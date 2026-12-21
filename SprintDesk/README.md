@@ -5,13 +5,10 @@ Role-based issue and progress tracker.
 - backend/  Spring Boot 3.2 (Java 17) + MySQL + JWT
 - frontend/ React 18 + Vite
 
-## Run the backend
-1. Start MySQL on localhost:3306 (or edit backend/src/main/resources/application.properties).
-2. cd backend && mvn spring-boot:run   (API on http://localhost:8080)
 
-## Run the frontend
-1. cd frontend && npm install
-2. npm run dev   (open http://localhost:5173)
+1. MySQL   :- http://localhost:3306 
+2. backend :- http://localhost:8082
+3. frontend:- http://localhost:5173
 
 ## Workflow
 1. Register as Team Lead and enter a team name.
